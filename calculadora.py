@@ -10,7 +10,7 @@ except:
     print("ERRO: VALOR INVÁLIDO!")
     exit()
 
-operacao = str(input("Entre a operação você quer realizar: "))
+operacao = str(input("Entre a operação que você quer realizar: "))
 
 print()
 
